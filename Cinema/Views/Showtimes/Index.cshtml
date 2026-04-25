@@ -1,0 +1,78 @@
+﻿@model Cinema.ViewModels.ShowingMHVM
+
+<h2>Showtimes</h2>
+
+<a asp-action="Create">Create New</a>
+
+<hr />
+
+<!-- 🔍 Filter Form -->
+<form method="get">
+
+    <label>Date:</label>
+    <input type="date" name="Date" value="@Model.DateFilter?.ToString("yyyy-MM-dd")" />
+
+    <label>Movie:</label>
+    <select name="MovieId">
+        <option value="">All</option>
+        @foreach (var m in Model.MovieList)
+        {
+            <option value="@m.MovieId" selected="@(Model.MovieFilter == m.MovieId)">
+                @m.Title
+            </option>
+        }
+    </select>
+
+    <label>Hall:</label>
+    <select name="HallId">
+        <option value="">All</option>
+        @foreach (var h in Model.HallList)
+        {
+            <option value="@h.HallId" selected="@(Model.HallFilter == h.HallId)">
+                @h.Name
+            </option>
+        }
+    </select>
+
+    <button type="submit">Filter</button>
+
+</form>
+
+<hr />
+
+<!-- 📋 Table -->
+<table class="table">
+    <thead>
+        <tr>
+            <th>Start Time</th>
+            <th>Movie</th>
+            <th>Hall</th>
+            <th>Actions</th>
+        </tr>
+    </thead>
+
+    <tbody>
+        @foreach (var item in Model.Showtimes)
+        {
+            <tr>
+                <td>@item.StartTime</td>
+
+                <!-- 🎥 Movie Name بدل ID -->
+                <td>
+                    @Model.MovieList.FirstOrDefault(m => m.MovieId == item.MovieId)?.Title
+                </td>
+
+                <!-- 🏢 Hall Name بدل ID -->
+                <td>
+                    @Model.HallList.FirstOrDefault(h => h.HallId == item.HallId)?.Name
+                </td>
+
+                <td>
+                    <a asp-action="Edit" asp-route-id="@item.ShowtimesId">Edit</a> |
+                    <a asp-action="Details" asp-route-id="@item.ShowtimesId">Details</a> |
+                    <a asp-action="Delete" asp-route-id="@item.ShowtimesId">Delete</a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

@@ -1,0 +1,38 @@
+﻿@model Cinema.ViewModels.ShowingMHVM
+
+<h2>Create Showtime</h2>
+
+<form asp-action="Create" method="post">
+
+    <div>
+        <label>Start Time</label>
+        <input asp-for="StartTime" type="datetime-local" />
+    </div>
+
+    <div>
+        <label>Movie</label>
+        <select asp-for="MovieId">
+            <option value="">Select Movie</option>
+            @foreach (var m in Model.MovieList)
+            {
+                <option value="@m.MovieId">@m.Title</option>
+            }
+        </select>
+    </div>
+
+    <div>
+        <label>Hall</label>
+        <select asp-for="HallId">
+            <option value="">Select Hall</option>
+            @foreach (var h in Model.HallList)
+            {
+                <option value="@h.HallId">@h.Name</option>
+            }
+        </select>
+    </div>
+
+    <br />
+
+    <button type="submit">Save</button>
+
+</form>

@@ -1,0 +1,255 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Samer\\source\\repos\\Cinema\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6C060A6D-BE0A-46D5-B9F0-FEA9FA50FA2D}|Cinema\\Cinema.csproj|c:\\users\\samer\\source\\repos\\cinema\\cinema\\controllers\\bookingcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6C060A6D-BE0A-46D5-B9F0-FEA9FA50FA2D}|Cinema\\Cinema.csproj|solutionrelative:cinema\\controllers\\bookingcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C060A6D-BE0A-46D5-B9F0-FEA9FA50FA2D}|Cinema\\Cinema.csproj|c:\\users\\samer\\source\\repos\\cinema\\cinema\\views\\showtimes\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6C060A6D-BE0A-46D5-B9F0-FEA9FA50FA2D}|Cinema\\Cinema.csproj|solutionrelative:cinema\\views\\showtimes\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C060A6D-BE0A-46D5-B9F0-FEA9FA50FA2D}|Cinema\\Cinema.csproj|c:\\users\\samer\\source\\repos\\cinema\\cinema\\viewmodels\\bookingusvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6C060A6D-BE0A-46D5-B9F0-FEA9FA50FA2D}|Cinema\\Cinema.csproj|solutionrelative:cinema\\viewmodels\\bookingusvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C060A6D-BE0A-46D5-B9F0-FEA9FA50FA2D}|Cinema\\Cinema.csproj|c:\\users\\samer\\source\\repos\\cinema\\cinema\\controllers\\moviescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6C060A6D-BE0A-46D5-B9F0-FEA9FA50FA2D}|Cinema\\Cinema.csproj|solutionrelative:cinema\\controllers\\moviescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C060A6D-BE0A-46D5-B9F0-FEA9FA50FA2D}|Cinema\\Cinema.csproj|c:\\users\\samer\\source\\repos\\cinema\\cinema\\controllers\\hallcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6C060A6D-BE0A-46D5-B9F0-FEA9FA50FA2D}|Cinema\\Cinema.csproj|solutionrelative:cinema\\controllers\\hallcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C060A6D-BE0A-46D5-B9F0-FEA9FA50FA2D}|Cinema\\Cinema.csproj|c:\\users\\samer\\source\\repos\\cinema\\cinema\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6C060A6D-BE0A-46D5-B9F0-FEA9FA50FA2D}|Cinema\\Cinema.csproj|solutionrelative:cinema\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C060A6D-BE0A-46D5-B9F0-FEA9FA50FA2D}|Cinema\\Cinema.csproj|c:\\users\\samer\\source\\repos\\cinema\\cinema\\viewmodels\\showingmhvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6C060A6D-BE0A-46D5-B9F0-FEA9FA50FA2D}|Cinema\\Cinema.csproj|solutionrelative:cinema\\viewmodels\\showingmhvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C060A6D-BE0A-46D5-B9F0-FEA9FA50FA2D}|Cinema\\Cinema.csproj|c:\\users\\samer\\source\\repos\\cinema\\cinema\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6C060A6D-BE0A-46D5-B9F0-FEA9FA50FA2D}|Cinema\\Cinema.csproj|solutionrelative:cinema\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C060A6D-BE0A-46D5-B9F0-FEA9FA50FA2D}|Cinema\\Cinema.csproj|c:\\users\\samer\\source\\repos\\cinema\\cinema\\views\\showtimes\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6C060A6D-BE0A-46D5-B9F0-FEA9FA50FA2D}|Cinema\\Cinema.csproj|solutionrelative:cinema\\views\\showtimes\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C060A6D-BE0A-46D5-B9F0-FEA9FA50FA2D}|Cinema\\Cinema.csproj|c:\\users\\samer\\source\\repos\\cinema\\cinema\\repositories\\showtimerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6C060A6D-BE0A-46D5-B9F0-FEA9FA50FA2D}|Cinema\\Cinema.csproj|solutionrelative:cinema\\repositories\\showtimerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C060A6D-BE0A-46D5-B9F0-FEA9FA50FA2D}|Cinema\\Cinema.csproj|c:\\users\\samer\\source\\repos\\cinema\\cinema\\views\\movies\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6C060A6D-BE0A-46D5-B9F0-FEA9FA50FA2D}|Cinema\\Cinema.csproj|solutionrelative:cinema\\views\\movies\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C060A6D-BE0A-46D5-B9F0-FEA9FA50FA2D}|Cinema\\Cinema.csproj|c:\\users\\samer\\source\\repos\\cinema\\cinema\\repositories\\interface\\ishowtimerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6C060A6D-BE0A-46D5-B9F0-FEA9FA50FA2D}|Cinema\\Cinema.csproj|solutionrelative:cinema\\repositories\\interface\\ishowtimerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C060A6D-BE0A-46D5-B9F0-FEA9FA50FA2D}|Cinema\\Cinema.csproj|c:\\users\\samer\\source\\repos\\cinema\\cinema\\repositories\\interface\\ibookingrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6C060A6D-BE0A-46D5-B9F0-FEA9FA50FA2D}|Cinema\\Cinema.csproj|solutionrelative:cinema\\repositories\\interface\\ibookingrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 289,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "BookingController.cs",
+              "DocumentMoniker": "C:\\Users\\Samer\\source\\repos\\Cinema\\Cinema\\Controllers\\BookingController.cs",
+              "RelativeDocumentMoniker": "Cinema\\Controllers\\BookingController.cs",
+              "ToolTip": "C:\\Users\\Samer\\source\\repos\\Cinema\\Cinema\\Controllers\\BookingController.cs",
+              "RelativeToolTip": "Cinema\\Controllers\\BookingController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-25T21:51:48.459Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MoviesController.cs",
+              "DocumentMoniker": "C:\\Users\\Samer\\source\\repos\\Cinema\\Cinema\\Controllers\\MoviesController.cs",
+              "RelativeDocumentMoniker": "Cinema\\Controllers\\MoviesController.cs",
+              "ToolTip": "C:\\Users\\Samer\\source\\repos\\Cinema\\Cinema\\Controllers\\MoviesController.cs",
+              "RelativeToolTip": "Cinema\\Controllers\\MoviesController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-25T21:56:52.133Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "BookingUSVM.cs",
+              "DocumentMoniker": "C:\\Users\\Samer\\source\\repos\\Cinema\\Cinema\\ViewModels\\BookingUSVM.cs",
+              "RelativeDocumentMoniker": "Cinema\\ViewModels\\BookingUSVM.cs",
+              "ToolTip": "C:\\Users\\Samer\\source\\repos\\Cinema\\Cinema\\ViewModels\\BookingUSVM.cs",
+              "RelativeToolTip": "Cinema\\ViewModels\\BookingUSVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-25T21:54:07.626Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "HallController.cs",
+              "DocumentMoniker": "C:\\Users\\Samer\\source\\repos\\Cinema\\Cinema\\Controllers\\HallController.cs",
+              "RelativeDocumentMoniker": "Cinema\\Controllers\\HallController.cs",
+              "ToolTip": "C:\\Users\\Samer\\source\\repos\\Cinema\\Cinema\\Controllers\\HallController.cs",
+              "RelativeToolTip": "Cinema\\Controllers\\HallController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-25T21:57:09.823Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\Samer\\source\\repos\\Cinema\\Cinema\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Cinema\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\Samer\\source\\repos\\Cinema\\Cinema\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Cinema\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-25T21:57:08.219Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ShowingMHVM.cs",
+              "DocumentMoniker": "C:\\Users\\Samer\\source\\repos\\Cinema\\Cinema\\ViewModels\\ShowingMHVM.cs",
+              "RelativeDocumentMoniker": "Cinema\\ViewModels\\ShowingMHVM.cs",
+              "ToolTip": "C:\\Users\\Samer\\source\\repos\\Cinema\\Cinema\\ViewModels\\ShowingMHVM.cs",
+              "RelativeToolTip": "Cinema\\ViewModels\\ShowingMHVM.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAUwB0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-25T19:09:47.616Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\Samer\\source\\repos\\Cinema\\Cinema\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Cinema\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\Samer\\source\\repos\\Cinema\\Cinema\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Cinema\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABwAAAB9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-25T21:20:15.374Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\Samer\\source\\repos\\Cinema\\Cinema\\Views\\Showtimes\\Create.cshtml",
+              "RelativeDocumentMoniker": "Cinema\\Views\\Showtimes\\Create.cshtml",
+              "ToolTip": "C:\\Users\\Samer\\source\\repos\\Cinema\\Cinema\\Views\\Showtimes\\Create.cshtml",
+              "RelativeToolTip": "Cinema\\Views\\Showtimes\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-25T20:34:24.261Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ShowtimeRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Samer\\source\\repos\\Cinema\\Cinema\\Repositories\\ShowtimeRepository.cs",
+              "RelativeDocumentMoniker": "Cinema\\Repositories\\ShowtimeRepository.cs",
+              "ToolTip": "C:\\Users\\Samer\\source\\repos\\Cinema\\Cinema\\Repositories\\ShowtimeRepository.cs",
+              "RelativeToolTip": "Cinema\\Repositories\\ShowtimeRepository.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwDIAAABSAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-25T19:11:52.207Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Samer\\source\\repos\\Cinema\\Cinema\\Views\\Movies\\Index.cshtml",
+              "RelativeDocumentMoniker": "Cinema\\Views\\Movies\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Samer\\source\\repos\\Cinema\\Cinema\\Views\\Movies\\Index.cshtml",
+              "RelativeToolTip": "Cinema\\Views\\Movies\\Index.cshtml",
+              "ViewState": "AgIAACEAAAAAAAAAAAAAADUAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-25T20:28:01.508Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "IShowtimeRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Samer\\source\\repos\\Cinema\\Cinema\\Repositories\\Interface\\IShowtimeRepository.cs",
+              "RelativeDocumentMoniker": "Cinema\\Repositories\\Interface\\IShowtimeRepository.cs",
+              "ToolTip": "C:\\Users\\Samer\\source\\repos\\Cinema\\Cinema\\Repositories\\Interface\\IShowtimeRepository.cs",
+              "RelativeToolTip": "Cinema\\Repositories\\Interface\\IShowtimeRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-25T20:15:28.174Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "IBookingRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Samer\\source\\repos\\Cinema\\Cinema\\Repositories\\Interface\\IBookingRepository.cs",
+              "RelativeDocumentMoniker": "Cinema\\Repositories\\Interface\\IBookingRepository.cs",
+              "ToolTip": "C:\\Users\\Samer\\source\\repos\\Cinema\\Cinema\\Repositories\\Interface\\IBookingRepository.cs",
+              "RelativeToolTip": "Cinema\\Repositories\\Interface\\IBookingRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-25T20:07:35.343Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 289,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Samer\\source\\repos\\Cinema\\Cinema\\Views\\Showtimes\\Index.cshtml",
+              "RelativeDocumentMoniker": "Cinema\\Views\\Showtimes\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Samer\\source\\repos\\Cinema\\Cinema\\Views\\Showtimes\\Index.cshtml",
+              "RelativeToolTip": "Cinema\\Views\\Showtimes\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-25T21:34:11.415Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
